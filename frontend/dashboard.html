@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BBMP Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="dashboard-container">
+        <h2>BBMP Dashboard</h2>
+        <button onclick="logout()" class="logout-btn">Logout</button>
+
+        <table id="reportTable">
+            <thead>
+                <tr>
+                    <th>Ward</th>
+                    <th>Street</th>
+                    <th>State</th>
+                    <th>Email</th>
+                    <th>Image</th>
+                    <th>Details</th>
+                    <th>Change Status</th>
+                </tr>
+            </thead>
+            <tbody>
+                <!-- Data will be loaded dynamically -->
+            </tbody>
+        </table>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pothole Analysis Result</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="analysis-container">
+        <div class="header-section">
+            <span></span>
+            <span></span>
+        <h2>Pothole Analysis Result</h2>
+        <button onclick="window.location.href='/dashboard.html'" class="back-btn">Back to Dashboard</button>
+        </div>
+        <div class="images-section">
+            <div class="image-item">
+                <h3>Original Image</h3>
+                <img src="<%= original_image %>" alt="Original pothole image" width="400"/>
+            </div>
+            <div class="image-item">
+                <h3>Depth Map</h3>
+                <img src="<%= depth_image %>" alt="Depth map" width="400"/>
+            </div>
+        </div>
+        <div class="details-section">
+        <div class="metrics-section">
+            <h3>Analysis Metrics</h3>
+            <p><strong>Depth:</strong> <%= depth_cm %> cm</p>
+            <p><strong>Width:</strong> <%= width_cm %> cm</p>
+            <p><strong>Height:</strong> <%= height_cm %> cm</p>
+            <p><strong>Severity:</strong> <%= severity %></p>
+        </div>
+
+        <div class="citizen-details-section">
+            <h3>Citizen Details</h3>
+            <p><strong>Email:</strong> <%= email %></p>
+            <p><strong>Ward:</strong> <%= ward %></p>
+            <p><strong>Street:</strong> <%= street %></p>
+            <p><strong>State:</strong> <%= state %></p>
+        </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
